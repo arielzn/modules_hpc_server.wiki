@@ -3,7 +3,7 @@ Using Ubuntu Server 14.04.
 
 # Server setup
 
-* Environment modules
+* [Environment modules](https://github.com/arielzn/modules_hpc_server/wiki/Environment-modules)
 
 * Nvidia drivers and Cuda SDK
 
