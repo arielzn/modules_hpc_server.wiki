@@ -7,24 +7,24 @@ Using Ubuntu server 14.04
 
 * Environment modules
 
-    * Nvidia drivers and Cuda SDK
+* Nvidia drivers and Cuda SDK
 
-    * Slurm job scheduler
+* Slurm job scheduler
 
 # Packages built from source
 
-    * GNU compilers
+* GNU compilers
 
-    * OpenMpi libraries
+* OpenMpi libraries
 
-    * MVAPICH2
+* MVAPICH2
 
-    * FFTW3 libraries
+* FFTW3 libraries
 
-    * OpenBlas libraries
+* OpenBlas libraries
 
-    * GROMACS builds
+* GROMACS builds
 
-    * GSL library
+* GSL library
 
-    * LAMMPS
+* LAMMPS
