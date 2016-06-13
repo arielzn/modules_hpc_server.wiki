@@ -3,9 +3,9 @@ Using Ubuntu server 14.04
 
 # Server setup
 
-    * Initial packages installation
+* Initial packages installation
 
-    * Environment modules
+* Environment modules
 
     * Nvidia drivers and Cuda SDK
 
