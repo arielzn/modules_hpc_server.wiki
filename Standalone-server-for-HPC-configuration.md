@@ -1,5 +1,5 @@
-Setup of a standalone server to be used for scientific computing. 
-Using Ubuntu server 14.04
+Setup of a standalone server to be used for scientific computing.
+Using Ubuntu Server 14.04.
 
 # Server setup
 
