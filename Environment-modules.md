@@ -1,9 +1,9 @@
 
-h3. Building environment-modules package
+### Building environment-modules package
 
 Required dependencies to build from source
 
-@sudo apt-get install tcl tcl8.4-dev@
+`sudo apt-get install tcl tcl8.4-dev`
 
 get the source package
 
