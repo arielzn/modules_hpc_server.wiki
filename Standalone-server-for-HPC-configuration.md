@@ -3,8 +3,6 @@ Using Ubuntu Server 14.04.
 
 # Server setup
 
-* Initial packages installation
-
 * Environment modules
 
 * Nvidia drivers and Cuda SDK
