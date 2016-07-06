@@ -17,7 +17,7 @@ Create custom install directory
 
 `sudo mkdir /opt/Modules`
 
-@sudo mkdir /opt/Modules/versions@
+`sudo mkdir /opt/Modules/versions`
 
 Configure install directory and make install
 
@@ -29,7 +29,7 @@ Configure install directory and make install
 
 Setup modules init for bash shell
 
-Create this file to load environment at login @/etc/profile.d/modules.sh@
+Create this file to load environment at login `/etc/profile.d/modules.sh`
 
 <pre><code class="bash">
 #----------------------------------------------------------------------#
