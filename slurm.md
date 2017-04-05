@@ -195,7 +195,7 @@ If not try executing
 
 ## Start Slurm after reboot
 
-* In order to create the /dev/nvidia0 and /dev/nvidia1 devices, a cuda code must be run as root. 
+* In order to create the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
 
 Like for example the deviceQuery provided in 
 
