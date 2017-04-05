@@ -7,7 +7,7 @@ Using Ubuntu Server 14.04.
 
 * [Environment modules](https://github.com/arielzn/modules_hpc_server/wiki/Environment-modules)
 
-* Nvidia drivers and Cuda SDK
+* [Nvidia drivers and Cuda SDK](https://github.com/arielzn/modules_hpc_server/wiki/nvidia-gpu-setup)
 
 * Slurm job scheduler
 
