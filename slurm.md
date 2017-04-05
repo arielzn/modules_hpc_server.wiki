@@ -180,6 +180,7 @@ Line added in `/etc/default/munge`
 <pre>OPTIONS="--force"</pre>
 
 Start daemons
+
     sudo /etc/init.d/munge start
     sudo /etc/init.d/slurmctld start
     sudo /etc/init.d/slurmd start
@@ -197,9 +198,7 @@ If not try executing
 
 * In order to create the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
 
-Like for example the deviceQuery provided in 
-
-    /opt/cuda/6.5/samples/1_Utilities/deviceQuery
+Like for example the deviceQuery provided in `/opt/cuda/6.5/samples/1_Utilities/deviceQuery`
 
 After compiling run as
 
@@ -211,12 +210,11 @@ It is common wisdom for intensive parallel codes (specially MPI) to disable hype
 
 * If we can not control/disable them from the BIOS, we can do
 
-    sudo for i in $(seq 24 47); do echo 0 >/sys/devices/system/cpu/cpu$i/online; done
+      sudo for i in $(seq 24 47); do echo 0 >/sys/devices/system/cpu/cpu$i/online; done
 
 * Finally, start both slurm daemons
 
-    sudo /etc/init.d/slurmctld start
-
-    sudo /etc/init.d/slurmd start
+     sudo /etc/init.d/slurmctld start
+     sudo /etc/init.d/slurmd start
 
 h2. Attached files
