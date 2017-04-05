@@ -56,7 +56,7 @@ Comment in `/opt/Modules/3.2.10/init/.modulespath` the line
 
 Finally, login in another remote shell and verify that
 
-`module avail`
+    module avail
 
 works.
 
