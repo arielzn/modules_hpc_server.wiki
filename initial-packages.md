@@ -2,7 +2,7 @@
 
 ## From official repositories
 
-`sudo apt-get install build-essential vim emacs`
+    sudo apt-get install build-essential vim emacs
 
 ## Custom repos
 
@@ -16,14 +16,11 @@ Then to get the packager keys and install:
 
 
 
-    `gpg --keyserver keyserver.ubuntu.com --recv-key E084DAB9`
-    `gpg -a --export E084DAB9 | sudo apt-key add - `
-
- sudo apt-key update
-
- sudo apt-get update
-
- sudo apt-get install r-base`
+    gpg --keyserver keyserver.ubuntu.com --recv-key E084DAB9
+    gpg -a --export E084DAB9 | sudo apt-key add - 
+    sudo apt-key update
+    sudo apt-get update
+    sudo apt-get install r-base`
 
 And any other package.
 
