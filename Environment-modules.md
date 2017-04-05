@@ -54,7 +54,7 @@ Comment in `/opt/Modules/3.2.10/init/.modulespath` the line
 <pre>/opt/Modules/3.2.10/modulefiles/				# General module files</pre>
 
 
-Finally, login in another remote shell and verify that
+Finally, login into another remote shell and verify that
 
     module avail
 
