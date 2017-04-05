@@ -1,10 +1,10 @@
 # Nvidia drivers and Cuda SDK
 
-## Custom ppa to get latest nvidia drivers
+## PPA to get latest nvidia drivers
 
     sudo apt-get remove nvidia-*
 
-Added to `/etc/apt/sources.list`
+Add to `/etc/apt/sources.list`
 
 <pre>
 ##### to get latest nvidia drivers
