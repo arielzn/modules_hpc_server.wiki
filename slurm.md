@@ -144,11 +144,15 @@ Creating slurm log and spool directories
 
 Creating init files for daemons (attached at the bottom)
 
-Controller daemon to be started on the server `/etc/init.d/slurmctld`
+Controller daemon to be started on the server 
+[/etc/init.d/slurmctld](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmctld)
 
-Client daemon to be started on every node `/etc/init.d/slurmd`
+Client daemon to be started on every node 
+[/etc/init.d/slurmd](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmd)
 
-Database daemon to be started on the server and every node `/etc/init.d/slurmdbd`
+Database daemon to be started on the server and every node 
+[/etc/init.d/slurmdbd](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmdbd)
+
 
 Creating file `/etc/profile.d/slurm.sh` to modify environment variables for custom SLURM location.
 We also define there some nice format to print queue and machine(s) information.
@@ -216,5 +220,3 @@ It is common wisdom for intensive parallel codes (specially MPI) to disable hype
 
      sudo /etc/init.d/slurmctld start
      sudo /etc/init.d/slurmd start
-
-h2. Attached files
