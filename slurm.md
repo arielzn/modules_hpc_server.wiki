@@ -200,7 +200,9 @@ If not try executing
 
 ## Start Slurm after reboot
 
-* In order to create the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
+* GPU devices
+
+In order to create the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
 
 Like for example the deviceQuery provided in `/opt/cuda/6.5/samples/1_Utilities/deviceQuery`
 
@@ -208,15 +210,15 @@ After compiling run as
 
     sudo ./deviceQuery
 
-### Hyperthreading
+* Hyperthreading
 
 It is common wisdom for intensive parallel codes (specially MPI) to disable hyperthreaded cores.
 
-* If we can not control/disable them from the BIOS, we can do
+If we can not control/disable them from the BIOS, we can do
 
       sudo for i in $(seq 24 47); do echo 0 >/sys/devices/system/cpu/cpu$i/online; done
 
 * Finally, start both slurm daemons
 
-     sudo /etc/init.d/slurmctld start
-     sudo /etc/init.d/slurmd start
+      sudo /etc/init.d/slurmctld start
+      sudo /etc/init.d/slurmd start
