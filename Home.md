@@ -9,7 +9,8 @@ Using Ubuntu Server 14.04.
 
 * [Nvidia drivers and Cuda SDK](https://github.com/arielzn/modules_hpc_server/wiki/nvidia-gpu-setup)
 
-* Slurm job scheduler
+* [Slurm job scheduler](https://github.com/arielzn/modules_hpc_server/wiki/slurm)
+
 
 # Packages built from source
 
