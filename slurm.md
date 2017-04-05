@@ -12,7 +12,7 @@ In case we'll want [accounting](https://computing.llnl.gov/linux/slurm/accountin
 
 ### Install of version 14.11.3
 
-We'll keep config files in common dir (in case we upgrade Slurm later)
+We'll keep config files in a common dir (in case we upgrade Slurm later)
 
     sudo mkdir /usr/local/etc/slurm
 
