@@ -26,12 +26,9 @@ According to nvidia website latest drivers to date (Jan-2015) for the  Nvidia Qu
 
     sudo apt-get install nvidia-340 libcuda1-340  nvidia-opencl-icd-340 nvidia-340-uvm --no-install-recommends
 
-After reboot it can be checked with
+After reboot, the used version can be checked with
 
-   cat /proc/driver/nvidia/version
-
-which version is being used.
-
+    cat /proc/driver/nvidia/version
 
 To avoid kernel upgrades later
 
