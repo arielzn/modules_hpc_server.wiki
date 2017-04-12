@@ -67,23 +67,8 @@ Client daemon to be started on every node
 Database daemon to be started on the server and every node 
 [/etc/init.d/slurmdbd](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmdbd)
 
-
-Creating file `/etc/profile.d/slurm.sh` to modify environment variables for custom SLURM location.
+Create the file [/etc/profile.d/slurm.sh](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurm.sh) to modify environment variables for the custom SLURM location.
 We also define there some nice format to print queue and machine(s) information.
-
-<pre>
-export MANPATH=$MANPATH:/opt/slurm/14.11.3/share/man
-export LIBRARY_PATH=$LIBRARY_PATH:/opt/slurm/14.11.3/lib
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/slurm/14.11.3/lib
-export CPATH=$CPATH:/opt/slurm/14.11.3/include/slurm
-export PATH=$PATH:/opt/slurm/14.11.3/bin
-
-## Slurm env variables
-export SQUEUE_FORMAT="%8i %15u  %.9P %.14j %.8T %.12M  %.4D  %.3C %.8b  %.20e"
-export SINFO_FORMAT="%10P %.5a %.12l %.8D %.6t %.10N %.7G %.15C"
-</pre>
-
-Logout and login to make these changes effective
 
 ## Startup SLURM for the first time
 
@@ -93,7 +78,7 @@ Initializing munge
     chown munge:munge /etc/munge/munge.key
     chmod 400 /etc/munge/munge.key
 
-Line added in `/etc/default/munge`
+Add the line in `/etc/default/munge`:
 
 <pre>OPTIONS="--force"</pre>
 
@@ -127,7 +112,7 @@ After compiling it run as
 
 It is common wisdom for intensive parallel codes (specially MPI) to disable hyperthreaded cores.
 
-If we can not control/disable them from the BIOS, we can do
+If we can not control/disable them from the BIOS, we do (in our 24 cores server where 24-47 are virtual ones):
 
       sudo for i in $(seq 24 47); do echo 0 >/sys/devices/system/cpu/cpu$i/online; done
 
