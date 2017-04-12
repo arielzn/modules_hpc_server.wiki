@@ -40,3 +40,5 @@ Installation examples in a local user directory. In all the cases we uncompress 
     module load libs/mkl/11.0.3
 
     cmake -DGMX_DOUBLE=on -DGMX_GPU=off -DGMX_FFT_LIBRARY=mkl -DGMX_MPI=on -DCMAKE_INSTALL_PREFIX=/home/user/bin/gromacs-4.6.7_intel ../gromacs-4.6.7
+    make -j 8
+    make install
