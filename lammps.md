@@ -8,7 +8,7 @@ Retrieve source and uncompress
 Load compiler
 
     module load mpi/openmpi/1.8.4_intel2015u1
-    libs/mkl/11.2.1@
+    libs/mkl/11.2.1
 
 ### Pre-build packages
 
