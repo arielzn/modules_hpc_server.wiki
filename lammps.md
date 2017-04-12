@@ -15,6 +15,7 @@ If we want the following extra packages:
 
 * lib/meam and lib/reax
 
+
     cd lib/package
     make -f Makefile.ifort
 
