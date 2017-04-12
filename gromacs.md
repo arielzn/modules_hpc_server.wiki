@@ -10,7 +10,6 @@ Installation examples in a local user directory. In all the cases we uncompress 
 ## GNU compilers
 ### Cpu only
 
-    module load compilers/gcc/4.8.4
     module load libs/openblas/0.2.13-gcc
     module load mpi/openmpi/1.8.4_gcc-4.8.4
     module load libs/fftw/3.3.4_gcc-4.8.4
@@ -21,7 +20,6 @@ Installation examples in a local user directory. In all the cases we uncompress 
 
 ### With GPU support
 
-    module load compilers/gcc/4.8.4
     module load libs/openblas/0.2.13-gcc
     module load mpi/openmpi/1.8.4_gcc-4.8.4
     module load libs/fftw/3.3.4_gcc-4.8.4
@@ -35,9 +33,8 @@ Installation examples in a local user directory. In all the cases we uncompress 
 
 ### CPU only
 
-    module load compilers/intel/2013sp1
-    module load mpi/openmpi/1.8.4_intel
-    module load libs/mkl/11.0.3
+    module load mpi/openmpi/1.8.4_intel2015u1
+    module load libs/mkl/11.2.1
 
     cmake -DGMX_DOUBLE=on -DGMX_GPU=off -DGMX_FFT_LIBRARY=mkl -DGMX_MPI=on -DCMAKE_INSTALL_PREFIX=/home/user/bin/gromacs-4.6.7_intel ../gromacs-4.6.7
     make -j 8
