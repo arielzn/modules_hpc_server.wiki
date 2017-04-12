@@ -107,7 +107,7 @@ Diff between default files and the ones modified for a standalone server being F
 -NodeName=linux[1-32] Procs=1 State=UNKNOWN
 -PartitionName=debug Nodes=linux[1-32] Default=YES MaxTime=INFINITE State=UP
 +GresTypes=gpu
-+NodeName=localhost Sockets=2 CoresPerSocket=12 ThreadsPerCore=1 Gres=gpu:2 State=UNKNOWN
++NodeName=localhost RealMemory=48000 Sockets=2 CoresPerSocket=12 ThreadsPerCore=1 Gres=gpu:2 State=UNKNOWN
 +PartitionName=monako Nodes=localhost Default=YES MaxTime=INFINITE State=UP
 </pre>
 
