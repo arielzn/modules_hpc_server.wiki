@@ -50,5 +50,5 @@ We change ownership of installdir to root again and set proper permissions:
     sudo chown root: -R /opt/packages/mvapich2/2.2_intel2015u1
     sudo chmod 755 -R /opt/packages/mvapich2/2.2_intel2015u1
 
-Create module file [/opt/Modules/3.2.10/modulefiles/mpi/mvapich2/2.0.1_gcc-4.8.4](https://github.com/arielzn/modules_hpc_server/blob/master/mpi/mvapich2/2.2_intel2015u1)
+Create module file [/opt/Modules/3.2.10/modulefiles/mpi/mvapich2/2.2_intel2015u1](https://github.com/arielzn/modules_hpc_server/blob/master/mpi/mvapich2/2.2_intel2015u1)
 
