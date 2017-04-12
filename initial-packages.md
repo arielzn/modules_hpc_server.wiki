@@ -12,16 +12,16 @@ Add to /etc/apt/sources.list
 
 `deb https://cran.rediris.es/bin/linux/ubuntu trusty/`
 
-Then to get the packager keys and install:
-
-
+Get the packager keys:
 
     gpg --keyserver keyserver.ubuntu.com --recv-key E084DAB9
     gpg -a --export E084DAB9 | sudo apt-key add - 
     sudo apt-key update
     sudo apt-get update
-    sudo apt-get install r-base`
 
-And any other package.
+Install the base package and any other you wish:
+
+    sudo apt-get install r-base
+
 
 
