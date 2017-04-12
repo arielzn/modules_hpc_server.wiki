@@ -26,9 +26,9 @@ Download source, build the different FP versions (double,single,long-double) and
     sudo make install
     make clean
 
-Create the module file to load libraries [/opt/Modules/3.2.10/modulefiles/libs/fftw/3.3.4_gcc-4.8.4](https://github.com/arielzn/modules_hpc_server/blob/master/libs/fftw/3.3.4_gcc-4.8.4)
+Create the module file [/opt/Modules/3.2.10/modulefiles/libs/fftw/3.3.4_gcc-4.8.4](https://github.com/arielzn/modules_hpc_server/blob/master/libs/fftw/3.3.4_gcc-4.8.4)
 
-## Build fftw3 with sse2 instrucction set
+## Build with sse2 instrucction set
 
 Identical steps as before but instead of flag `--enable-avx` must be used  `--enable-sse2`.
 Module file [/opt/Modules/3.2.10/modulefiles/libs/fftw/3.3.4-sse2_gcc-4.8.4](https://github.com/arielzn/modules_hpc_server/blob/master/libs/fftw/3.3.4-sse2_gcc-4.8.4)
