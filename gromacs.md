@@ -1,5 +1,6 @@
 
-Using upstream 4.6.7 version
+Using upstream 4.6.7 version.
+
 Installation examples in a local user directory. In all the cases we uncompress and create a build directory to compile inside it.
 
     tar xf gromacs-4.6.7.tar.gz
