@@ -5,7 +5,7 @@ Then, the module files must be created to load the corresponding environment. It
 
 Module for compilers [/opt/Modules/3.2.10/modulefiles/compilers/intel/2015u1](https://github.com/arielzn/modules_hpc_server/blob/master/compilers/intel/2015u1)
 
-Module for MKL [/opt/Modules/3.2.10/modulefiles/compilers/intel/2015u1](https://github.com/arielzn/modules_hpc_server/blob/master/libs/mkl/11.2.1)
+Module for MKL [/opt/Modules/3.2.10/modulefiles/libs/mkl/11.2.1](https://github.com/arielzn/modules_hpc_server/blob/master/libs/mkl/11.2.1)
 
 Module to handle the license [/opt/Modules/3.2.10/modulefiles/licenses/intel](https://github.com/arielzn/modules_hpc_server/blob/master/licenses/intel)
 You must put the .lic license file you got in one of the directories specified in the license module.
