@@ -10,7 +10,7 @@ In case we'll want [accounting](https://computing.llnl.gov/linux/slurm/accountin
 
     sudo apt-get install mysql-server libmysqlclient-dev
 
-### Install of version 14.11.3
+### Install version 14.11.3
 
 We'll keep config files in a common dir (in case we upgrade Slurm later)
 
@@ -39,97 +39,11 @@ Copying default config files to sysconfdir
 
     sudo cp etc/slurm.epilog.clean /usr/local/etc/slurm/
 
-Diff between default files and the ones modified for a standalone server being Frontend and Node
+The config files are setup as can be seen in the diffs for [/usr/local/etc/slurm/slurm.conf](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurm.conf.diff) and [/usr/local/etc/slurm/slurmdbd.conf](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmdbd.conf.diff) .
 
-<pre>
---- /usr/local/etc/slurm/slurm.conf.example	
-+++ /usr/local/etc/slurm/slurm.conf	
-@@ -9,7 +9,7 @@
- # See the slurm.conf man page for more information.
- #
--ClusterName=linux
--ControlMachine=linux0
--#ControlAddr=
-+#ClusterName=linux
-+ControlMachine=srvulx13
-+ControlAddr=127.0.0.1
- #BackupController=
- #BackupAddr=
-@@ -22,6 +22,6 @@
- #JobCredentialPrivateKey=
- #JobCredentialPublicCertificate=
--StateSaveLocation=/tmp
--SlurmdSpoolDir=/tmp/slurmd
-+StateSaveLocation=/tmp/slurm
-+SlurmdSpoolDir=/var/spool/slurm
- SwitchType=switch/none
- MpiDefault=none
-@@ -32,5 +32,5 @@
- CacheGroups=0
- #FirstJobId=
--ReturnToService=0
-+ReturnToService=1
- #MaxJobCount=
- #PlugStackConfig=
-@@ -44,5 +44,6 @@
- #TaskProlog=
- #TaskEpilog=
--#TaskPlugin=
-+TaskPlugin=task/cgroup
-+#TaskPluginParam=Cores
- #TrackWCKey=no
- #TreeWidth=50
-@@ -63,6 +64,7 @@
- #SchedulerPort=
- #SchedulerRootFilter=
--SelectType=select/linear
- FastSchedule=1
-+SelectType=select/cons_res
-+SelectTypeParameters=CR_Core,CR_ONE_TASK_PER_CORE
- #PriorityType=priority/multifactor
- #PriorityDecayHalfLife=14-0
-@@ -75,8 +77,8 @@
- #
- # LOGGING
--SlurmctldDebug=3
--#SlurmctldLogFile=
--SlurmdDebug=3
--#SlurmdLogFile=
-+SlurmctldDebug=verbose
-+SlurmctldLogFile=/var/log/slurm/slurmctld.log
-+SlurmdDebug=verbose
-+SlurmdLogFile=/var/log/slurm/slurmd.log
- JobCompType=jobcomp/none
- #JobCompLoc=
-@@ -93,4 +95,5 @@
- #
- # COMPUTE NODES
--NodeName=linux[1-32] Procs=1 State=UNKNOWN
--PartitionName=debug Nodes=linux[1-32] Default=YES MaxTime=INFINITE State=UP
-+GresTypes=gpu
-+NodeName=localhost RealMemory=48000 Sockets=2 CoresPerSocket=12 ThreadsPerCore=1 Gres=gpu:2 State=UNKNOWN
-+PartitionName=monako Nodes=localhost Default=YES MaxTime=INFINITE State=UP
-</pre>
-
-<pre>
---- /usr/local/etc/slurm/slurmdbd.conf.example	
-+++ /usr/local/etc/slurm/slurmdbd.conf	
-@@ -13,7 +13,7 @@
- #
- # Authentication info
- AuthType=auth/munge
--#AuthInfo=/var/run/munge/munge.socket.2
-+AuthInfo=/var/run/munge/munge.socket.2
- #
- # slurmDBD info
- DbdAddr=localhost
-@@ -35,5 +35,5 @@
- #StoragePort=1234
- StoragePass=password
- StorageUser=slurm
--#StorageLoc=slurm_acct_db
-+StorageLoc=slurm_acct_db
-</pre>
+Notice that at the end of the slurm.conf file must be defined the specific characteristics of your server. 
+In this example is a dual socket motherboard with 12-cores each (Xeon E5-2695), 48GB of RAM, 2 GPUs and we don't want to use hyperthreading.
+The same machine will be running the slurm daemons and performing the computations, so the only Node in the main queue is the localhost itself.
 
 Creating _slurm_ system user required to run the daemons
 
