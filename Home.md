@@ -26,8 +26,8 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 
 * [OpenBlas](https://github.com/arielzn/modules_hpc_server/wiki/openblas)
 
-* GSL library
+* [GSL library](https://github.com/arielzn/modules_hpc_server/wiki/gsl)
 
-* GROMACS builds
+* [GROMACS builds](https://github.com/arielzn/modules_hpc_server/wiki/gromacs)
 
-* LAMMPS
+* [LAMMPS](https://github.com/arielzn/modules_hpc_server/wiki/lammps)
