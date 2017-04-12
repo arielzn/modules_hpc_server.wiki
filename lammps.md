@@ -1,8 +1,9 @@
 ## Build with Intel and MKL
 
 Retrieve source and uncompress
+
     tar xf lammps-stable.tar.gz
-    cd lammps-XXX/src
+    cd lammps-XXX/
 
 Load compiler
 
@@ -15,7 +16,7 @@ In case we want the following extra packages
 
 * lib/meam and lib/reax
 
-    cd ../lib/package
+    cd lib/package
     make -f Makefile.ifort
 
 edit `Makefile.lammps` to get
@@ -30,7 +31,7 @@ meam_SYSPATH =
 
 * lib/poems
 
-    cd ../lib/poems
+    cd lib/poems
     make -f Makefile.icc
     cp Makefile.lammps.empty Makefile.lammps
 
