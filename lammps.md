@@ -11,7 +11,7 @@ Load compiler and MKL
 
 ### Pre-build packages
 
-In case we want the following extra packages
+If we want the following extra packages:
 
 * lib/meam and lib/reax
 
