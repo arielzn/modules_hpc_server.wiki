@@ -20,7 +20,7 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 
 * [MVAPICH2](https://github.com/arielzn/modules_hpc_server/wiki/mvapich2)
 
-* FFTW3 libraries
+* [FFTW3 library](https://github.com/arielzn/modules_hpc_server/wiki/fftw3)
 
 * OpenBlas libraries
 
