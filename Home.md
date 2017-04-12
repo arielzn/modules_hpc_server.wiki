@@ -68,7 +68,7 @@ The last line is the CPUs status as `Allocated / Idle / Other / Total`
 
 ### Example scripts to submit jobs
 
-*Batch script for a parallel MPI only job*
+**Batch script for a parallel MPI only job**
 
 For a parallel MPI application build with OpenMPI or MVAPICH2 (notice the difference in the execution line).
 
@@ -92,7 +92,9 @@ mpirun  /path/to/binary
 ## For MVAPICH2 compilation
 srun  /path/to/binary
 
-*Batch script for a serial job*
+</pre>
+
+**Batch script for a serial job**
 
 This one is for any kind of serial job
 
