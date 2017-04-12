@@ -36,7 +36,7 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 
 ### Custom software with environment modules
 
-By following the previous steps, the compilers and different numerical libraries are setup through the `module` command. This allows to easily cherry-pick different versions of a given compiler and different flavors of MPI implementations.
+By following the previous steps, the compilers and different numerical libraries are setup through the `module` command. This allows to easily cherry-pick different versions of a given compiler/library and different flavors of MPI implementations.
 
 The main options of the module command are:
 
