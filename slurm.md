@@ -102,7 +102,7 @@ If not try executing
 * GPU devices
 
 For some reason the device files for the GPUs are not created at boot time.
-In order to make the system aware of the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
+If we hit that issue, to make the system aware of the `/dev/nvidia0` and `/dev/nvidia1` devices a cuda code must be run as root.
 Like for instance the deviceQuery sample provided in `/opt/cuda/6.5/samples/1_Utilities/deviceQuery`
 After compiling it run as
 
@@ -111,7 +111,6 @@ After compiling it run as
 * Hyperthreading
 
 It is common wisdom for intensive parallel codes (specially MPI) to disable hyperthreaded cores.
-
 If we can not control/disable them from the BIOS, we do (in our 24 cores server where 24-47 are virtual ones):
 
       sudo for i in $(seq 24 47); do echo 0 >/sys/devices/system/cpu/cpu$i/online; done
