@@ -6,7 +6,7 @@ Install dir
 
     sudo mkdir -p /opt/packages/fftw/3.3.4_gcc-4.8.4
 
-Download source, build the different FP versions (normal,single,long-double) and install:
+Download source, build the different FP versions (double,single,long-double) and install:
 
     wget http://www.fftw.org/fftw-3.3.4.tar.gz
     tar xf fftw-3.3.4.tar.gz
