@@ -10,12 +10,13 @@ dependencies for multilib build
 
     sudo apt-get install libc6-dev-i386
 
-Get the source and prepare build dir
+Get the source, prepare build directory, compile and install
 
     mkdir 4.9.2
     wget http://mirror.bbln.org/gcc/releases/gcc-4.9.2/gcc-4.9.2.tar.gz
     tar xzf gcc-4.9.2.tar.gz
     cd gcc-4.9.2
+
     ./contrib/download_prerequisites
     cd ..
     mkdir objdir
