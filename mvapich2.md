@@ -5,6 +5,7 @@
 module load compilers/gcc/4.8.4
 
 Create custom install dir
+
     sudo mkdir -p  /opt/packages/mvapich2/2.0.1_gcc-4.8.4
 
 Get source, build and install as root:
