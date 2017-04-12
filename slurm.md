@@ -90,7 +90,7 @@ Start daemons
 
 If everything starts successfully, `squeue` should return
 
-<pre>JOBID PARTITION           NAME     USER    STATE      TIME  NODE  CPU              END_TIME</pre>
+<pre>JOBID PARTITION     NAME     USER    STATE      TIME  NODE  CPU    END_TIME</pre>
 
 If not try executing
 
