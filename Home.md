@@ -31,3 +31,82 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 * [GROMACS builds](https://github.com/arielzn/modules_hpc_server/wiki/gromacs)
 
 * [LAMMPS](https://github.com/arielzn/modules_hpc_server/wiki/lammps)
+
+# Usage
+
+### Custom software with environment modules
+
+By following the previous steps, the compilers and different numerical libraries are setup through the `module` command. This allows to easily cherry-pick different versions of a given compiler and different flavors of MPI implementations.
+
+The main options of the module command are:
+
+    module avail               # to list all available modules you can load
+    module load moduleName     # to load moduleName into your environment
+    module unload moduleName   # to unload moduleName from your environment
+    module purge               # to remove all loaded modules
+    module list                # to list your currently loaded modules
+
+### SLURM queuing system
+
+To submit jobs
+
+    sbatch script.sh
+
+To check queue status
+
+    squeue
+
+To cancel a job
+
+    scancel jobid
+
+To check the status of every node (only the localhost in this case). The last line is the CPUs status as `Allocated / Idle / Other / Total`
+
+    sinfo
+
+### Example scripts to submit jobs
+
+*Batch script for a parallel MPI only job*
+
+For a parallel MPI application build with OpenMPI or MVAPICH2 (notice the difference in the execution line).
+
+<pre>
+#!/bin/bash
+#SBATCH --job-name=mpi_job
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=8
+## exectuion time days-hours:minutes
+#SBATCH --time 7-0:00
+
+### modules required ( the ones used to compile the code)
+module load mpi/....
+module load libs/....
+
+### launch job
+
+## For OpenMPI compilation
+mpirun  /path/to/binary
+
+## For MVAPICH2 compilation
+srun  /path/to/binary
+
+*Batch script for a serial job*
+
+This one is for any kind of serial job
+
+<pre>
+#!/bin/bash
+#SBATCH --job-name=serial_job
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+## exectuion time days-hours:minutes
+#SBATCH --time 7-0:00
+
+### modules required ( the ones used to compile the code)
+module load compiler/.....
+
+### launch job
+
+/path/to/binary
+
+</pre>
