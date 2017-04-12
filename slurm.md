@@ -56,15 +56,15 @@ Creating slurm log and spool directories
     sudo chown slurm:slurm /var/spool/slurm
     sudo chown slurm:slurm /var/log/slurm
 
-Creating init files for daemons (attached at the bottom)
+The init files for the daemons must be created:
 
-Controller daemon to be started on the server 
+* Controller daemon to be started on the server 
 [/etc/init.d/slurmctld](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmctld)
 
-Client daemon to be started on every node 
+* Client daemon to be started on every node 
 [/etc/init.d/slurmd](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmd)
 
-Database daemon to be started on the server and every node 
+* Database daemon to be started on the server and every node 
 [/etc/init.d/slurmdbd](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurmdbd)
 
 Create the file [/etc/profile.d/slurm.sh](https://github.com/arielzn/modules_hpc_server/blob/master/slurm/slurm.sh) to modify environment variables for the custom SLURM location.
