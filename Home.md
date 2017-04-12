@@ -1,6 +1,9 @@
 Setup of a standalone server to be used for High Performance Computing using Ubuntu Server 14.04.
 The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on each socket, 48 GB of RAM and 2 Nvidia GPUs.
 
+Despite this guide is intended for a machine exclusively used for HPC computing, the guides for setting up Environment Modules (EM) and the ones explaining how to build packages from source handled by EM, can be applied for a personal workstation also. This is very useful for someone developing Parallel applications, as that setup will allow to switch cleanly between different combinations of Compilers/Libraries/Parallel Interfaces.
+
+
 # Server setup
 
 * [Initial packages install](https://github.com/arielzn/modules_hpc_server/wiki/initial-packages)
