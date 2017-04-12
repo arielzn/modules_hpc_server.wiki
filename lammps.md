@@ -16,7 +16,7 @@ If we want the following extra packages:
 * lib/meam and lib/reax
 
         cd lib/package
-     make -f Makefile.ifort
+         make -f Makefile.ifort
 
   edit `Makefile.lammps` to get
 
@@ -30,9 +30,9 @@ If we want the following extra packages:
 
 * lib/poems
 
-     cd lib/poems
-     make -f Makefile.icc
-     cp Makefile.lammps.empty Makefile.lammps
+        cd lib/poems
+        make -f Makefile.icc
+        cp Makefile.lammps.empty Makefile.lammps
 
 ### Main source
 
