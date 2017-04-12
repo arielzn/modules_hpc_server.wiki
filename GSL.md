@@ -15,4 +15,4 @@ Download source, build and install:
     make
     sudo make install
 
-Module file (/opt/Modules/3.2.10/modulefiles/libs/gsl/1.16)[https://github.com/arielzn/modules_hpc_server/blob/master/libs/gsl/1.16]
+Module file [/opt/Modules/3.2.10/modulefiles/libs/gsl/1.16](https://github.com/arielzn/modules_hpc_server/blob/master/libs/gsl/1.16)
