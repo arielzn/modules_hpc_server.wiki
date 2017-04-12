@@ -2,7 +2,8 @@
 
 ## Building custom gcc version and its modulefile
 
-Create install dir
+Create custom install dir
+
     sudo mkdir -p /opt/packages/gcc/4.9.2
 
 dependencies for multilib build
