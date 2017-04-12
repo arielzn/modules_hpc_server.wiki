@@ -116,11 +116,12 @@ If not try executing
 
 * GPU devices
 
-In order to create the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
+For some reason the device files for the GPUs are not created at boot time.
+In order to make the system aware of the `/dev/nvidia0` and `/dev/nvidia1` devices, a cuda code must be run as root. 
 
-Like for example the deviceQuery provided in `/opt/cuda/6.5/samples/1_Utilities/deviceQuery`
+Like for instance the deviceQuery sample provided in `/opt/cuda/6.5/samples/1_Utilities/deviceQuery`
 
-After compiling run as
+After compiling it run as
 
     sudo ./deviceQuery
 
