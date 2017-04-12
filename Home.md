@@ -1,5 +1,5 @@
 Setup of a standalone server to be used for High Performance Computing using Ubuntu Server 14.04.
-The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on each socket, 48 GB of ram and 2 Nvidia GPUs.
+The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on each socket, 48 GB of RAM and 2 Nvidia GPUs.
 
 # Server setup
 
