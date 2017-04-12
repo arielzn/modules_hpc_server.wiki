@@ -60,9 +60,11 @@ To cancel a job
 
     scancel jobid
 
-To check the status of every node (only the localhost in this case). The last line is the CPUs status as `Allocated / Idle / Other / Total`
+To check the status of every node (only the localhost in this case). 
 
     sinfo
+
+The last line is the CPUs status as `Allocated / Idle / Other / Total`
 
 ### Example scripts to submit jobs
 
