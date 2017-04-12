@@ -29,26 +29,7 @@ Configure install directory and make install
 
 Setup modules init for bash shell
 
-Create this file to load environment at login `/etc/profile.d/modules.sh`
-
-<pre><code class="bash">
-#----------------------------------------------------------------------#
-# system-wide profile.modules                                          #
-# Initialize modules for all sh-derivative shells                      #
-#----------------------------------------------------------------------#
-trap "" 1 2 3
-
-case "$0" in
-    -bash|bash|*/bash) . /opt/Modules/3.2.10/init/bash ;;
-       -ksh|ksh|*/ksh) . /opt/Modules/3.2.10/init/ksh ;;
-       -zsh|zsh|*/zsh) . /opt/Modules/3.2.10/init/zsh ;;
-          -sh|sh|*/sh) . /opt/Modules/3.2.10/init/sh ;;
-                    *) . /opt/Modules/3.2.10/init/sh ;;  # default for scripts
-esac
-
-trap - 1 2 3
-</code></pre>
-
+Create this file to load environment at login [/etc/profile.d/modules.sh](https://github.com/arielzn/modules_hpc_server/blob/master/config_files/modules.sh)
 
 Comment in `/opt/Modules/3.2.10/init/.modulespath` the line
 <pre>/opt/Modules/3.2.10/modulefiles/		# General module files</pre>
