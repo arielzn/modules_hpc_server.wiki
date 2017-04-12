@@ -5,10 +5,9 @@ Retrieve source and uncompress
     tar xf lammps-stable.tar.gz
     cd lammps-XXX/
 
-Load compiler
+Load compiler and MKL
 
-    module load mpi/openmpi/1.8.4_intel2015u1
-    libs/mkl/11.2.1
+    module load mpi/openmpi/1.8.4_intel2015u1 libs/mkl/11.2.1
 
 ### Pre-build packages
 
