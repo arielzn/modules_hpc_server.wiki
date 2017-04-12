@@ -1,4 +1,3 @@
-# OpenMPI interface
 
 ## Build with GNU compilers
 
