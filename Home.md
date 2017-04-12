@@ -14,7 +14,7 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 
 # Packages built from source
 
-* GNU compilers
+* [GNU compilers](https://github.com/arielzn/modules_hpc_server/wiki/gnu-compilers)
 
 * OpenMpi libraries
 
