@@ -17,6 +17,7 @@ If we want the following extra packages:
 
 
     cd lib/package
+
     make -f Makefile.ifort
 
 edit `Makefile.lammps` to get
