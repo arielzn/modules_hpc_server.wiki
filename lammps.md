@@ -15,7 +15,7 @@ If we want the following extra packages:
 
 * lib/meam and lib/reax
 
-     cd lib/package
+        cd lib/package
      make -f Makefile.ifort
 
   edit `Makefile.lammps` to get
