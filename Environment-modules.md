@@ -51,7 +51,7 @@ trap - 1 2 3
 
 
 Comment in `/opt/Modules/3.2.10/init/.modulespath` the line
-<pre>/opt/Modules/3.2.10/modulefiles/				# General module files</pre>
+<pre>/opt/Modules/3.2.10/modulefiles/		# General module files</pre>
 
 
 Finally, login into another remote shell and verify that
