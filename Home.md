@@ -24,10 +24,10 @@ The machine is a dual socket motherboard with a 12-core Intel Xeon E5-2695 on ea
 
 * [FFTW3 library](https://github.com/arielzn/modules_hpc_server/wiki/fftw3)
 
-* OpenBlas libraries
-
-* GROMACS builds
+* [OpenBlas](https://github.com/arielzn/modules_hpc_server/wiki/openblas)
 
 * GSL library
+
+* GROMACS builds
 
 * LAMMPS
