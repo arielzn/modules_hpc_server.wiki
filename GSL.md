@@ -11,7 +11,6 @@ Download source, build and install:
     wget http://ftp.rediris.es/mirror/GNU/gnu/gsl/gsl-1.16.tar.gz
     tar xf gsl-1.16.tar.gz
     cd gsl-1.16
-    sudo mkdir -p /opt/packages/gsl/1.16
     ./configure --prefix=/opt/packages/gsl/1.16
     make
     sudo make install
