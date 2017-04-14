@@ -72,7 +72,7 @@ The last line is the CPUs status as `Allocated / Idle / Other / Total`
 
 **Batch script for a parallel MPI only job**
 
-For a parallel MPI application built with OpenMPI or MVAPICH2 which were installed as described in the previous section (notice the difference in the binary execution line).
+For a parallel MPI application built with OpenMPI or MVAPICH2 that were installed as described in the previous section (notice the difference in the binary execution line).
 
 <pre>
 #!/bin/bash
