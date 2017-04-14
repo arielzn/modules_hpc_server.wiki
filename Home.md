@@ -38,7 +38,7 @@ Despite this guide is intended for a machine exclusively used for HPC computing,
 
 ### Custom software with environment modules
 
-By following the previous steps, the compilers and different numerical libraries are setup through the `module` command. This allows to easily cherry-pick different versions of a given compiler/library and flavors of MPI implementations.
+By following the previous steps, the compilers and different numerical libraries are setup through the `module` command. This allows to easily cherry-pick different versions of a given compiler, library and MPI implementations.
 
 The main options of the module command are:
 
